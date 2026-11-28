@@ -1,0 +1,13 @@
+:root {
+  --black: #0a0a0a;
+  --card: #141414;
+  --card2: #1c1c1c;
+  --orange: #ff7a1a;
+  --orange-dark: #e65f00;
+  --white: #ffffff;
+  --muted: #a3a3a3;
+  --border: #262626;
+  --radius: 14px;
+  --font-head: 'Montserrat', sans-serif;
+  --font-body: 'Inter', sans-serif;
+}
