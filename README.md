@@ -17,8 +17,8 @@
 </p>
 
 <p align="center">
-  <a href="LIVE_SITE_URL"><b>Live site</b></a> ·
-  <a href="LIVE_API_URL/api/health"><b>API health check</b></a>
+  <a href="https://future-fs-03-one-peach.vercel.app"><b>Live site</b></a> ·
+  <a href="https://ironpeak-api-dcuo.onrender.com/api/health"><b>API health check</b></a>
 </p>
 
 <p align="center">
